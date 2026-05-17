@@ -15,4 +15,17 @@ func main() {
 		runes = append(runes, r)
 	}
 	fmt.Printf("%v\n", runes)
+	var exampleString []string
+	noneEmpty(exampleString)
+}
+
+func noneEmpty(strings []string) []string {
+	i := 0
+	for _, s := range strings {
+		if s != "" {
+			strings[i] = s
+			i++
+		}
+	}
+	return strings[:i]
 }
