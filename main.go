@@ -17,6 +17,10 @@ func main() {
 	fmt.Printf("%v\n", runes)
 	var exampleString []string
 	noneEmpty(exampleString)
+	var x = []int{1, 2, 3}
+	newX, oldX := remove(x, 1)
+
+	fmt.Printf("%v, %v\n", newX, oldX)
 }
 
 func noneEmpty(strings []string) []string {
@@ -28,4 +32,11 @@ func noneEmpty(strings []string) []string {
 		}
 	}
 	return strings[:i]
+}
+
+func remove(x []int, i int) ([]int, []int) {
+	fmt.Println(x[:i])
+	fmt.Println(x[i+1:])
+	x = append(x[:i], x[i+1:]...)
+	return x[:len(x)-1], x
 }
