@@ -21,6 +21,7 @@ func main() {
 	newX, oldX := remove(x, 1)
 
 	fmt.Printf("%v, %v\n", newX, oldX)
+	PointerMain()
 }
 
 func noneEmpty(strings []string) []string {
