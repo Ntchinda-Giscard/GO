@@ -21,7 +21,7 @@ func main() {
 	newX, oldX := remove(x, 1)
 
 	fmt.Printf("%v, %v\n", newX, oldX)
-	PointerMain()
+	MapsMain()
 }
 
 func noneEmpty(strings []string) []string {
