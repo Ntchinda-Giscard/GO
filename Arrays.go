@@ -5,5 +5,6 @@ import "fmt"
 func Arrays() {
 	var a [3]int
 
-	fmt.Println(a)
+	fmt.Printf("First element =%v\n", a[0])
+	fmt.Printf("Last element =%v\n", a[len(a)-1])
 }
