@@ -3,6 +3,6 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Print("Welcome to this Conference booking application")
-	PointerMain()
+	fmt.Println("Welcome to this Conference booking application")
+	Arrays()
 }
