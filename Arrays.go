@@ -26,6 +26,7 @@ func Arrays() {
 	fmt.Println(RMB, symbol[RMB])
 
 	experimentalArray := [...]int{99}
-
 	fmt.Println(experimentalArray)
+
+	fmt.Printf("The capacity of q: is %v, and the length of q is %v\n", cap(q), len(q))
 }
