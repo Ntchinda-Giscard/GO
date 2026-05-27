@@ -11,4 +11,21 @@ func Arrays() {
 	fmt.Printf("First element = %v\n", a[0])
 	fmt.Printf("Last element = %v\n", a[len(a)-1])
 	fmt.Printf("New arrays %v, %v, %v\n", r, q, p)
+	fmt.Printf("%T\n", p)
+
+	// The size of an array is part of its type
+	type Currency int
+	const (
+		USD Currency = iota
+		EUR
+		GBP
+		RMB
+	)
+	symbol := [...]string{USD: "$", GBP: "£", RMB: "¥", EUR: "€"}
+
+	fmt.Println(RMB, symbol[RMB])
+
+	experimentalArray := [...]int{99}
+
+	fmt.Println(experimentalArray)
 }
