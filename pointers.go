@@ -19,6 +19,8 @@ func PointerMain() {
 	slicePointer := &slices[0]
 
 	fmt.Printf("The pointer of slices is %v\n", slicePointer)
+	var xPrime, y int
+	fmt.Printf("x is %v, y is %v\n", xPrime, y)
 }
 
 //0x16719ed24138
