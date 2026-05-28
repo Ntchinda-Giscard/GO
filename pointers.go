@@ -15,8 +15,7 @@ func PointerMain() {
 
 	*p = 2
 	fmt.Printf("The new value of X is : %v\n", x)
-	slices := make([]int, 5)
-	slicePointer := &slices[0]
+	slicePointer := new(make([]int, 5))
 
 	fmt.Printf("The pointer of slices is %v\n", slicePointer)
 	var xPrime, y int
